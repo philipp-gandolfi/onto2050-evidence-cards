@@ -8,7 +8,7 @@ from collections import Counter
 from pathlib import Path
 
 from onto2050_evidence_cards import __version__
-from onto2050_evidence_cards.cards import all_cards, markdown, snapshot
+from onto2050_evidence_cards.cards import PROPOSALS, all_cards, markdown, snapshot
 from onto2050_evidence_cards.parse import parse_clone
 
 
@@ -21,6 +21,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("demo", help="summarize the cards built from the bundled snapshot")
     show = sub.add_parser("show", help="print one card")
     show.add_argument("folder")
+    sub.add_parser("proposals", help="print the proposed cards (not CMAP indicators)")
     b = sub.add_parser("build", help="rebuild from a local clone of CMAP's repository")
     b.add_argument("--source", type=Path, required=True)
     b.add_argument("--out", type=Path, default=Path("CARDS.md"))
@@ -37,6 +38,9 @@ def main(argv: list[str] | None = None) -> int:
         Path("snapshot.json").write_text(json.dumps({"indicators": records}, indent=1))
         print(f"Wrote {len(cards)} cards to {args.out}")
         return 0
+    if args.command == "proposals":
+        print("\n\n".join(markdown(c) for c in PROPOSALS))
+        return 0
     cards = all_cards()
     if args.command == "show":
         match = [c for c in cards if c.folder == args.folder]
@@ -52,8 +56,11 @@ def main(argv: list[str] | None = None) -> int:
     print(f"With a target: {sum(c.has_target for c in cards)}")
     print(f"Showing groups (race, quintile or area type): {sum(c.shows_groups for c in cards)}")
     print(f"Sample-survey based, no margins of error in the CSV: {sum(c.survey for c in cards)}")
+    print(f"Proposed by this repository, not CMAP indicators: {len(PROPOSALS)}")
     print()
     print(markdown(next(c for c in cards if c.folder == "terminal-carload-transit")))
+    print()
+    print(markdown(PROPOSALS[0]))
     return 0
 
 

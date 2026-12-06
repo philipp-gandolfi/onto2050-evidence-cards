@@ -43,3 +43,14 @@ def test_survey_without_moe_is_flagged() -> None:
     assert card.survey and any("margins of error" in s for s in card.cannot_show)
     record["columns"] = ["YEAR", "RATE", "RATE_MOE"]
     assert not any("margins of error" in s for s in build(record).cannot_show)
+
+
+def test_proposal_card_is_labeled_and_kept_apart() -> None:
+    from onto2050_evidence_cards.cards import PROPOSALS, all_cards, markdown
+
+    assert len(all_cards()) == 38
+    assert all(not c.proposal for c in all_cards())
+    (p,) = PROPOSALS
+    text = markdown(p)
+    assert p.proposal and text.startswith("### PROPOSAL, not a CMAP indicator:")
+    assert "95th to the 50th percentile" in text and "490.611" in text

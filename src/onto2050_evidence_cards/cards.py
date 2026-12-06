@@ -37,6 +37,7 @@ class Card:
     survey: bool
     cannot_show: list[str] = field(default_factory=list)
     to_make_checkable: list[str] = field(default_factory=list)
+    proposal: bool = False  # True: suggested by this repository, not a CMAP indicator
 
 
 def _has(title: str, words: tuple[str, ...]) -> bool:
@@ -112,6 +113,40 @@ def build(record: dict[str, Any]) -> Card:
     )
 
 
+PROPOSALS: list[Card] = [
+    Card(
+        folder="proposal-truck-travel-time-reliability",
+        title="Truck travel time reliability on the region's Interstates",
+        url="https://www.law.cornell.edu/cfr/text/23/490.611",
+        summary=(
+            "Shippers plan around a bad day, not an average one. For each Interstate segment "
+            "and time period, the ratio of the 95th to the 50th percentile truck travel time "
+            "(TTTR), as defined in 23 CFR 490.607 and 490.611, reported by corridor next to "
+            "the existing Chicago Terminal carload transit time."
+        ),
+        source=(
+            "Proposed: FHWA National Performance Management Research Data Set (NPMRDS) "
+            "truck travel times, the data set CMAP already uses for two highway indicators"
+        ),
+        kind="time",
+        has_target=False,
+        shows_groups=False,
+        survey=False,
+        cannot_show=[
+            "It measures trucks on Interstates only, not local roads, rail or the last mile.",
+            "It shows how unreliable travel is, not what the delay costs shippers or why it "
+            "happened.",
+            "A regional index hides the corridors where most freight moves.",
+        ],
+        to_make_checkable=[
+            "Report it by corridor and time period, not only as one regional index.",
+            "Publish the segment-level data and the review date with any target.",
+        ],
+        proposal=True,
+    )
+]
+
+
 def snapshot() -> dict[str, Any]:
     text = resources.files("onto2050_evidence_cards").joinpath("data/cmap_snapshot.json")
     data: dict[str, Any] = json.loads(text.read_text(encoding="utf-8"))
@@ -124,8 +159,11 @@ def all_cards(records: list[dict[str, Any]] | None = None) -> list[Card]:
 
 
 def markdown(card: Card) -> str:
+    head = f"### [{card.title}]({card.url})"
+    if card.proposal:
+        head = f"### PROPOSAL, not a CMAP indicator: [{card.title}]({card.url})"
     lines = [
-        f"### [{card.title}]({card.url})",
+        head,
         "",
         f"{card.summary}",
         "",

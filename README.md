@@ -33,6 +33,7 @@ Kinds: activity 5, condition 3, outcome 21, time 5, value 4
 With a target: 31
 Showing groups (race, quintile or area type): 10
 Sample-survey based, no margins of error in the CSV: 9
+Proposed by this repository, not CMAP indicators: 1
 
 ### [Chicago Terminal Carload Transit Time](https://www.cmap.illinois.gov/2050/indicators/terminal-carload-transit)
 
@@ -51,6 +52,22 @@ The indicator measures the fluidity of the Chicago Terminal, which is important 
 - Add the same measure across income groups or places.
 - Add a high percentile (for example the 95th) next to the average.
 - State the review date and what happens if the series misses the target.
+
+### PROPOSAL, not a CMAP indicator: [Truck travel time reliability on the region's Interstates](https://www.law.cornell.edu/cfr/text/23/490.611)
+
+Shippers plan around a bad day, not an average one. For each Interstate segment and time period, the ratio of the 95th to the 50th percentile truck travel time (TTTR), as defined in 23 CFR 490.607 and 490.611, reported by corridor next to the existing Chicago Terminal carload transit time.
+
+*Kind:* time · *Target:* no · *Groups shown:* no · *Source:* Proposed: FHWA National Performance Management Research Data Set (NPMRDS) truck travel times, the data set CMAP already uses for two highway indicators
+
+**What it cannot show**
+
+- It measures trucks on Interstates only, not local roads, rail or the last mile.
+- It shows how unreliable travel is, not what the delay costs shippers or why it happened.
+- A regional index hides the corridors where most freight moves.
+
+**What would make it checkable**
+
+...
 ```
 
 ## The problem
@@ -68,6 +85,8 @@ The tool reads each indicator's readme (title, summary, source, column names) an
 - an annual average of time or delay → add a high percentile
 - a gross value (exports, market value) → not value added or wages; for exports, the exporter's address is not the place of production
 - every card: a change in the series does not show what caused it
+
+One more card is a **proposal, not a CMAP indicator**: truck travel time reliability on the region's Interstates, the ratio of the 95th to the 50th percentile truck travel time as defined in 23 CFR 490.607 and 490.611, by corridor. It is printed under its own heading, never mixed with CMAP's 38 indicators; `onto2050-evidence-cards proposals` shows it.
 
 `onto2050-evidence-cards show terminal-carload-transit` prints one card; `onto2050-evidence-cards build --source <clone>` rebuilds all cards from a fresh clone of CMAP's repository.
 
