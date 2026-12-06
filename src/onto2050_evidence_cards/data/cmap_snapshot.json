@@ -1,0 +1,649 @@
+{
+ "source_repository": "https://github.com/CMAP-REPOS/ONTO2050-indicators",
+ "source_commit_date": "2026-09-04",
+ "license": "CC BY 4.0, Chicago Metropolitan Agency for Planning",
+ "indicators": [
+  {
+   "folder": "access-to-parks",
+   "columns": [
+    "YEAR",
+    "PARK_ACCESS_4PLUS",
+    "PARK_ACCESS_10PLUS",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "PARK_ACCESS_4PLUS_EDA",
+    "PARK_ACCESS_4PLUS_NOT_EDA",
+    "PARK_ACCESS_10PLUS_EDA",
+    "PARK_ACCESS_10PLUS_NOT_EDA",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Access to Parks",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/access-to-parks",
+   "summary": "This indicator measures [per capita access to parks](https://www.cmap.illinois.gov/2050/maps/parks) based on geographic proximity to recreational open space.",
+   "source": "CMAP analysis of data from the CMAP Land Use Inventory and the U.S. Census Bureau’s 2010 Census",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "board-member-training",
+   "columns": [
+    "YEAR",
+    "PCT_GOVS_TRAINING",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Local Governments That Train Appointed Board Members",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/board-member-training",
+   "summary": "This indicator tracks the percentage of local governments whose appointed board members with development review authority have recently completed relevant professional development training.",
+   "source": "CMAP municipal survey",
+   "geography": "The 284 municipalities represented in the seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "bridge-condition",
+   "columns": [
+    "YEAR",
+    "PCT_BRIDGE_AREA_POOR",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Percentage of Roadway Bridge Area in “Poor” Condition",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/nhs-bridges",
+   "summary": "Like pavement condition, tracking bridge condition helps measure the region’s progress on improving the existing transportation system.",
+   "source": "CMAP analysis of the Federal Highway Administration's National Bridge Inventory (NBI)",
+   "geography": "Seven-county CMAP region, plus Aux Sable Township in Grundy County and Sandwich and Somonauk Townships in DeKalb County",
+   "has_target": true
+  },
+  {
+   "folder": "commute-time-race-ethnicity",
+   "columns": [
+    "YEAR",
+    "COMMUTE_MINS_ASIAN",
+    "COMMUTE_MINS_BLACK",
+    "COMMUTE_MINS_HISPANIC",
+    "COMMUTE_MINS_WHITE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Average Journey to Work Time by Race and Ethnicity",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/commute-time-race-ethnicity",
+   "summary": "This indicator measures the average one-way commute time of workers in the Chicago metropolitan statistical area by race and ethnicity, inclusive of all modes of transportation.",
+   "source": "CMAP analysis of the U.S. Census Bureau's American Community Survey (ACS) Public Use Microdata Sample (PUMS)",
+   "geography": "The collection of [Public Use Microdata Areas (PUMAs)](https://www.census.gov/programs-surveys/geography/guidance/geo-areas/pumas.html) for which the majority of the 2020 population lived within the Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area (i.e. the MSA minus Jasper and Newton Counties in Indiana)",
+   "has_target": false
+  },
+  {
+   "folder": "conserved-land-acres",
+   "columns": [
+    "YEAR",
+    "CONSERVED_ACRES",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "TOTAL_CAL_ACRES",
+    "PROTECTED_CAL_ACRES",
+    "PCT_PROTECTED_CAL_AREAS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Acres of Conserved Land",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/conserved-land-acres",
+   "summary": "This indicator measures the total number of acres in the region used for land and water preservation (i.e., forest preserves, natural areas, and conservation easements).",
+   "source": "CMAP analysis of data from the Illinois Department of Natural Resources, the seven counties’ forest preserve districts, the CMAP Land Use Inventory, and the National Conservation Easement Database (NCED)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "educational-attainment",
+   "columns": [
+    "YEAR",
+    "PCT_ASSOC_DEG_PLUS",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "PCT_ASSOC_DEG_PLUS_ALL",
+    "PCT_ASSOC_DEG_PLUS_ASIAN",
+    "PCT_ASSOC_DEG_PLUS_BLACK",
+    "PCT_ASSOC_DEG_PLUS_HISPANIC",
+    "PCT_ASSOC_DEG_PLUS_WHITE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Educational Attainment",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/educational-attainment",
+   "summary": "This measure reports the proportion of residents in the Chicago region who are age 25 and older holding an associate’s degree or higher.",
+   "source": "CMAP analysis of data from the U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "farmland-acres",
+   "columns": [
+    "YEAR",
+    "FARM_ACRES_HUMAN_CONS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Acres of Farmland Used to Harvest Produce for Direct Human Consumption",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/farmland-acres",
+   "summary": "This indicator tracks the total number of farmland acres in the region that support food for direct human consumption.",
+   "source": "CMAP analysis of data from the U.S. Department of Agriculture (USDA) Census of Agriculture",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "greenhouse-gas-emissions",
+   "columns": [
+    "YEAR",
+    "GHG_EMISSIONS_MMTCO2E",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Greenhouse Gas Emissions",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/greenhouse-gas-emissions",
+   "summary": "This indicator measures the total amount of greenhouse gas (GHG) emissions produced in the CMAP region.",
+   "source": "Chicago Regional Greenhouse Gas Emissions Inventory",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "highway-congestion-hours",
+   "columns": [
+    "YEAR",
+    "AVG_CONGESTED_HOURS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Average Congested Hours of Weekday Travel for Limited Access Highways",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/highway-congestion-hours",
+   "summary": "Congestion has negative effects on the regional economy (in terms of wasted time) and air quality (in terms of additional emissions).",
+   "source": "CMAP analysis of data from the Federal Highway Administration (FHWA) National Performance Measurement Research Data Set (NPMRDS)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "household-income-race-ethnicity",
+   "columns": [
+    "YEAR",
+    "MED_HH_INC_ALL",
+    "MED_HH_INC_ASIAN",
+    "MED_HH_INC_BLACK",
+    "MED_HH_INC_HISPANIC",
+    "MED_HH_INC_WHITE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Median Household Income by Race and Ethnicity",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/household-income-race-ethnicity",
+   "summary": "This indicator measures median household income by race and ethnicity in the Chicago metropolitan statistical area (in 2016 inflation-adjusted dollars).",
+   "source": "CMAP analysis of data from the U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area",
+   "has_target": false
+  },
+  {
+   "folder": "housing-transportation-percent-income",
+   "columns": [
+    "YEAR",
+    "PCT_INCOME_H",
+    "PCT_INCOME_T",
+    "PCT_INCOME_HT",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "PCT_INCOME_HT_ALL",
+    "PCT_INCOME_HT_HISPANIC",
+    "PCT_INCOME_HT_WHITE",
+    "PCT_INCOME_HT_BLACK",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Percentage of Income Spent on Housing and Transportation by Moderate- and Low-Income Households",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/housing-transportation-percent-income",
+   "summary": "This measure estimates the share of household income spent on housing and transportation (H+T) costs for moderate- and low-income households.",
+   "source": "CMAP analysis of public-use microdata from the Bureau of Labor Statistics Consumer Expenditure Survey",
+   "geography": "Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area",
+   "has_target": true
+  },
+  {
+   "folder": "impervious-area",
+   "columns": [
+    "YEAR",
+    "IMPERVIOUS_ACRES",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Acres of Impervious Area",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/impervious-area",
+   "summary": "This indicator measures the total number of acres of impervious surfaces in the region; it is the entire amount of hard surface (such as buildings, sidewalks and streets) in the landscape.",
+   "source": "CMAP analysis of data from the United States Geological Survey (USGS) National Land Cover Database (NLCD)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "income-inequality",
+   "columns": [
+    "YEAR",
+    "GINI_COEFF_CHI",
+    "GINI_COEFF_BOS",
+    "GINI_COEFF_LA",
+    "GINI_COEFF_NY",
+    "GINI_COEFF_WAS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Gini Coefficient",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/income-inequality",
+   "summary": "This indicator summarizes income inequality in the Chicago region.",
+   "source": "The U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "The Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area and selected peer MSAs",
+   "has_target": false
+  },
+  {
+   "folder": "infill-development",
+   "columns": [
+    "YEAR_RANGE",
+    "END_YEAR",
+    "PCT_RES_UNITS_INFILL",
+    "PCT_NONRES_SQFT_INFILL",
+    "ACTUAL_OR_TARGET",
+    "YEAR_RANGE",
+    "END_YEAR",
+    "PCT_RES_UNITS_INFILL_EDA",
+    "PCT_RES_UNITS_INFILL_NOT_EDA",
+    "PCT_NONRES_SQFT_INFILL_EDA",
+    "PCT_NONRES_SQFT_INFILL_NOT_EDA",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Share of Post-2015 Development Occurring in Infill Supportive Areas",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/infill-development",
+   "summary": "This indicator uses the Northeastern Illinois Development Database (NDD) to measure the cumulative share of development that occurs in the region’s [highly and partially infill supportive areas](https://datahub.cmap.illinois.gov/dataset/on-to-2050-snapshot-data-infill-and-tod).",
+   "source": "CMAP’s Northeastern Illinois Development Database (NDD)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "manufacturing-exports",
+   "columns": [
+    "YEAR",
+    "MANUF_EXPORTS_VALUE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Manufacturing exports",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/manufacturing-exports",
+   "summary": "This measure tracks the total value of manufactured goods exported from the region.",
+   "source": "CMAP analysis of U.S. International Trade Administration data",
+   "geography": "Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area",
+   "has_target": false
+  },
+  {
+   "folder": "mean-household-income",
+   "columns": [
+    "YEAR",
+    "MEAN_INC_REL2006_QUINT1",
+    "MEAN_INC_REL2006_QUINT2",
+    "MEAN_INC_REL2006_QUINT3",
+    "MEAN_INC_REL2006_QUINT4",
+    "MEAN_INC_REL2006_QUINT5",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Change in Mean Household Income Since 2006 by Quintile",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/mean-household-income",
+   "summary": "This indicator measures change in mean household income since 2006 by quintile in the Chicago metropolitan statistical area.",
+   "source": "CMAP analysis of data from the U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area",
+   "has_target": false
+  },
+  {
+   "folder": "non-residential-market-value",
+   "columns": [
+    "YEAR",
+    "NONRES_VAL_EDA",
+    "NONRES_VAL_NOT_EDA",
+    "NONRES_VAL_ALL",
+    "PCT_CHG_NONRES_VAL_EDA",
+    "PCT_CHG_NONRES_VAL_NOT_EDA",
+    "PCT_CHG_NONRES_VAL_ALL",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Change in Non-Residential Market Value in Disinvested and Economically Disconnected Areas Since 2010",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/non-residential-market-value",
+   "summary": "This kindred indicator measures percent change in aggregate non-residential market value in [economically disconnected and disinvested areas (EDAs)](https://www.cmap.illinois.gov/2050/maps/eda) versus the remaining parts of the region since 2010.",
+   "source": "CMAP analysis of county assessor data",
+   "geography": "Seven-county CMAP region (divided into EDAs vs. the rest of the region)",
+   "has_target": false
+  },
+  {
+   "folder": "non-single-occupancy-modes",
+   "columns": [
+    "YEAR",
+    "PCT_NONSOV_CARPOOL",
+    "PCT_NONSOV_TRANSIT",
+    "PCT_NONSOV_BIKE",
+    "PCT_NONSOV_WALK",
+    "PCT_NONSOV_HOME",
+    "PCT_NONSOV_TOTAL",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Percentage of Trips to Work via Non-SOV Modes",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/non-single-occupancy-modes",
+   "summary": "Encouraging multimodal travel makes the best use of the system, reduces greenhouse gas emissions, and improves quality of life.",
+   "source": "CMAP analysis of the U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "patenting-activity",
+   "columns": [
+    "YEAR",
+    "PATENTS_CHI",
+    "PATENTS_USA",
+    "PCT_PATENTS_CHI",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Patenting Activity",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/patenting-activity",
+   "summary": "This indicator tracks the total number of utility patents (for “any novel, non-obvious, and useful machine, article of manufacture, composition of matter or process”) issued to residents and businesses in the Chicago region by the U.S.",
+   "source": "CMAP analysis of U.S. Patent and Trademark Office and PatentsView data",
+   "geography": "Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area",
+   "has_target": true
+  },
+  {
+   "folder": "pavement-condition",
+   "columns": [
+    "YEAR",
+    "PCT_PAVEMENT_NA_INTER",
+    "PCT_PAVEMENT_NA_NHS",
+    "PCT_PAVEMENT_NA_IDOT",
+    "PCT_PAVEMENT_NA_ALL",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Percentage of Highway Pavement in “Not Acceptable” Condition",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/nhs-pavement",
+   "summary": "Maintaining the existing transportation network and improving state of good repair are substantive priorities of ON TO 2050.",
+   "source": "CMAP analysis of IDOT's Illinois Roadway Information System (IRIS)",
+   "geography": "Seven-county CMAP region, plus Aux Sable Township in Grundy County and Sandwich and Somonauk Townships in DeKalb County",
+   "has_target": true
+  },
+  {
+   "folder": "population-jobs-transit-availability",
+   "columns": [
+    "YEAR",
+    "PCT_POP_TA_MODHI",
+    "PCT_JOBS_TA_MODHI",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Population and Jobs with at Least “Moderately High” Transit Availability",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/population-jobs-transit-availability",
+   "summary": "This indicator will report the percentage of population and jobs with “moderately high” or “high” transit availability.",
+   "source": "Chicago Metropolitan Agency for Planning",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "rail-crossing-delay",
+   "columns": [
+    "YEAR",
+    "WEEKDAY_DELAY_HOURS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Motorist Delay at Highway-Rail Grade Crossings",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/rail-crossing-delay",
+   "summary": "CMAP estimates that weekday motorist delay at the region’s grade crossings cost residents $332 million in wasted productivity in 2018 alone.",
+   "source": "CMAP analysis of Illinois Commerce Commission data",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "regional-trails",
+   "columns": [
+    "YEAR",
+    "PCT_RGTP_COMPLETE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Percentage of Regional Greenways and Trails Plan Completed",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/regional-trails",
+   "summary": "This indicator tracks the total miles of all trails in the 2016 Northeastern Illinois [Regional Greenways and Trails Plan (RGTP)](https://www.cmap.illinois.gov/documents/10180/911218/MOB_Regional_greenways_and_trails_map_FINAL.pdf/01630e87-4862-9de4-5bdc-9586176fa7ae) that are completed or let for construction.",
+   "source": "Chicago Metropolitan Agency for Planning",
+   "geography": "Seven-county CMAP region, plus Aux Sable Township in Grundy County",
+   "has_target": true
+  },
+  {
+   "folder": "reliable-interstate-travel",
+   "columns": [
+    "YEAR",
+    "PCT_RELIABLE_PERS_MILES",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Percentage of Person-Miles Traveled on the Interstate System with Reliable Travel Time",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/reliable-interstate-travel",
+   "summary": "Unreliable travel times on these critical roads requires their users to budget extra time to ensure they arrive at their destinations on time.",
+   "source": "CMAP analysis of data from the Federal Highway Administration (FHWA) National Performance Measurement Research Data Set (NPMRDS)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "state-revenue-disbursement",
+   "columns": [
+    "YEAR",
+    "MUNIS_LOW_DISBURSEMENT",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Municipalities with Per Capita State Revenue Disbursement Below 80 Percent of Regional Median",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/state-revenue-disbursement",
+   "summary": "Municipalities with strong revenue levels relative to public service needs may be better able to maintain their fiscal condition and serve their residents and businesses.",
+   "source": "CMAP analysis of U.S. Census Population Estimates and Illinois Department of Revenue data",
+   "geography": "The 284 municipalities represented in the seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "stem-employment",
+   "columns": [
+    "YEAR",
+    "STEM_JOBS",
+    "ALL_JOBS",
+    "PCT_STEM_JOBS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Employment in STEM Occupations",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/stem-employment",
+   "summary": "This indicator tracks employment in science, technology, engineering, and mathematics (STEM) fields in the seven-county Chicago region.",
+   "source": "CMAP analysis of Economic Modeling Specialists International (Emsi) data",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "terminal-carload-transit",
+   "columns": [
+    "YEAR",
+    "CHI_CARLOAD_TRANSIT_HOURS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Chicago Terminal Carload Transit Time",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/terminal-carload-transit",
+   "summary": "The indicator measures the fluidity of the Chicago Terminal, which is important to the economic strength of the region’s rail industry.",
+   "source": "CMAP analysis of Chicago Transportation Coordination Office data provided by RailInc",
+   "geography": "The Chicago Terminal (extending from the City of Chicago to roughly the Indiana Harbor Belt Railway in the near-west suburbs)",
+   "has_target": true
+  },
+  {
+   "folder": "traffic-fatalities",
+   "columns": [
+    "YEAR",
+    "TRAFFIC_FATALITIES",
+    "TRAFFIC_FATALITIES_5YR_AVG",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Number of Traffic Fatalities",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/traffic-fatalities",
+   "summary": "Ensuring a safer transportation system – for all modes – is a growing priority for the nation and region.",
+   "source": "Illinois Department of Transportation crash reports",
+   "geography": "Seven-county CMAP region, plus Aux Sable Township in Grundy County and Sandwich and Somonauk Townships in DeKalb County",
+   "has_target": true
+  },
+  {
+   "folder": "traffic-signals",
+   "columns": [
+    "YEAR",
+    "INTERSECTIONS_TP_QJ",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Number of Intersections with Transit Priority or Queue Jumping",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/traffic-signals",
+   "summary": "Road infrastructure and technology affect the speed, frequency, and reliability of transit ridership, but lie outside the control of the transit agencies themselves.",
+   "source": "Chicago Metropolitan Agency for Planning",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "transit-preference",
+   "columns": [
+    "YEAR",
+    "TP_MILES_EXPWY",
+    "TP_MILES_STREET",
+    "TP_MILES_TOTAL",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Miles of Roadway with Transit Preference",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/transit-preference",
+   "summary": "This indicator tracks the allocation of road space to buses.",
+   "source": "Chicago Metropolitan Agency for Planning",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "transit-repair",
+   "columns": [
+    "YEAR",
+    "CTA_BUSES_PAST_ULB",
+    "CTA_BUSES_TOTAL",
+    "PACE_BUSES_PAST_ULB",
+    "PACE_BUSES_TOTAL",
+    "PCT_BUSES_PAST_ULB",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "CTA_RAILVEH_PAST_ULB",
+    "CTA_RAILVEH_TOTAL",
+    "METRA_RAILVEH_PAST_ULB",
+    "METRA_RAILVEH_TOTAL",
+    "PCT_RAILVEH_PAST_ULB",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "PCT_SLOW_ZONES",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Transit Asset State of Good Repair",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/transit-repair",
+   "summary": "Maintaining the existing transportation network and improving state of good repair are substantive priorities of ON TO 2050.",
+   "source": "CMAP analysis of Federal Transit Administration (FTA) National Transit Database (NTD)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "unemployment-race-ethnicity",
+   "columns": [
+    "YEAR",
+    "PCT_UNEMPLOYED_ALL",
+    "PCT_UNEMPLOYED_BLACK",
+    "PCT_UNEMPLOYED_ASIAN",
+    "PCT_UNEMPLOYED_HISPANIC",
+    "PCT_UNEMPLOYED_WHITE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Unemployment by Race and Ethnicity",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/unemployment-race-ethnicity",
+   "summary": "This indicator tracks unemployment rates for the population age 16 years and over in the Chicago metropolitan statistical area by race and ethnicity.",
+   "source": "The U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "Chicago-Naperville-Elgin, IL-IN-WI Metropolitan Statistical Area",
+   "has_target": false
+  },
+  {
+   "folder": "unlinked-transit-trips",
+   "columns": [
+    "YEAR",
+    "UNLINKED_TRANSIT_TRIPS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Annual Unlinked Transit Trips",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/unlinked-transit-trips",
+   "summary": "This indicator tracks the total number of annual unlinked transit trips.",
+   "source": "The Federal Transit Administration (FTA) National Transit Database (NTD)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "venture-capital-funding",
+   "columns": [
+    "YEAR",
+    "IL_PCT_VC_DEALS",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Venture Capital Funding",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/venture-capital-funding",
+   "summary": "This indicator measures the State of Illinois’ share of total U.S.",
+   "source": "CMAP analysis of data in PitchBook-NVCA's Venture Monitor report",
+   "geography": "State of Illinois",
+   "has_target": true
+  },
+  {
+   "folder": "walkable-areas",
+   "columns": [
+    "YEAR",
+    "PCT_POP_HIGHLY_WALKABLE",
+    "PCT_JOBS_HIGHLY_WALKABLE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Population and Jobs in Highly Walkable Areas",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/walkable-areas",
+   "summary": "ON TO 2050 places a high priority on supporting development of compact, walkable communities to help meet increasing demand for these places, support transit, and improve mobility.",
+   "source": "Chicago Metropolitan Agency for Planning",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "water-demand",
+   "columns": [
+    "YEAR",
+    "TOTAL_DEMAND_MGD",
+    "RES_DEMAND_GPCD",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "NET_PUMPAGE_MGD",
+    "LOSS_MGD",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "DEEP_BEDROCK_MGD",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Water Demand",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/water-demand",
+   "summary": "This indicator tracks total daily water demand, as well as per capita demand for residential water use.",
+   "source": "Illinois State Water Survey; Chicago Metropolitan Agency for Planning ON TO 2050 Regional Water Demand Forecast",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "watersheds-low-imperviousness",
+   "columns": [
+    "YEAR",
+    "PCT_WS_AREA_LT10_IMP",
+    "PCT_WS_AREA_10_25_IMP",
+    "PCT_WS_AREA_25_60_IMP",
+    "PCT_WS_AREA_GT60_IMP",
+    "PCT_WS_AREA_LT25_IMP",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Regional Land in Watersheds Below 25 Percent Impervious Coverage",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/watersheds-low-imperviousness",
+   "summary": "This indicator tracks the change in impervious surface by watershed catchment throughout the region as an indicator of health and integrity of aquatic resources.",
+   "source": "CMAP analysis of data from the United States Geological Survey (USGS) National Land Cover Database (NLCD) and the United States Environmental Protection Agency (EPA) National Hydrography Dataset Plus (NHDPlus)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  },
+  {
+   "folder": "workforce-participation",
+   "columns": [
+    "YEAR",
+    "WORKFORCE_PARTIC_RATE",
+    "ACTUAL_OR_TARGET",
+    "YEAR",
+    "WORKFORCE_PARTIC_RATE_ALL",
+    "WORKFORCE_PARTIC_RATE_BLACK",
+    "WORKFORCE_PARTIC_RATE_ASIAN",
+    "WORKFORCE_PARTIC_RATE_HISPANIC",
+    "WORKFORCE_PARTIC_RATE_WHITE",
+    "ACTUAL_OR_TARGET"
+   ],
+   "title": "Workforce Participation",
+   "url": "https://www.cmap.illinois.gov/2050/indicators/workforce-participation",
+   "summary": "This indicator tracks the percentage of the regional population (age 20-64) that is either working or actively looking for work.",
+   "source": "CMAP analysis of data from the U.S. Census Bureau’s American Community Survey (ACS)",
+   "geography": "Seven-county CMAP region",
+   "has_target": true
+  }
+ ]
+}
